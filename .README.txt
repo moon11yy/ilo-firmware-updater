@@ -1,0 +1,6 @@
+
+1 - ilos.txt
+
+2 - Create-iLO-Credentials-Console.bat
+
+3 - Run-Update-iLO.bat
